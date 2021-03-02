@@ -4,9 +4,9 @@ In this week, we implemented the doubly linked list, single and doubly linked ci
 
 # Details
 - Organized every task. (Andrea, Christian and Antonio 100%)
-- Implemented a C Stack. (Antonio 100%)
-- Implemented a Python Stack. (Christian100%)
-- Implemented a Java Stack. (Andrea100%)
+- Implemented a ´C´ Stack. (Antonio 100%)
+- Implemented a ´Python´ Stack. (Christian100%)
+- Implemented a ´Java´ Stack. (Andrea100%)
 - Implemented a C Circular simple LinkedList. (Antonio 100%)
 - Implemented a Python Circular simple  LinkedList. (Christian100%)
 - Implemented a Java Circular simple LinkedList. (Andrea100%)
